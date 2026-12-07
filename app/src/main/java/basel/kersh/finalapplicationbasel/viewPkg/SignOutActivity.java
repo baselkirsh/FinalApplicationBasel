@@ -10,7 +10,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 import basel.kersh.finalapplicationbasel.R;
 
-public class SignOutActivity extends AppCompatActivity {
+public class  SignOutActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
