@@ -51,23 +51,10 @@ public class MainActivity extends AppCompatActivity {
                 return insets;
             });
         }
-        btnAddTaskScreen = findViewById(R.id.btnAddTaskScreen);
-        btnAddTaskScreen.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(MainActivity.this, ActivityAddTask.class);
-                startActivity(intent);
+
             }
-        });
-        btnRegisterScreen = findViewById(R.id.btnRegisterScreen);
-        btnRegisterScreen.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(MainActivity.this, activity_register.class);
-                startActivity(intent);
-            }
-        });
-    }
+
+
         @Override
         public boolean onCreateOptionsMenu(Menu menu) {
             getMenuInflater().inflate(R.menu.main_menu, menu);
